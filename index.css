@@ -1,0 +1,240 @@
+img{
+    width: 100%;
+}
+span,a{
+    display: inline-block;
+}
+body{
+    margin: 0%;
+}
+.container{
+    width: 70%;
+    margin: auto;
+    
+}
+.hero-content {
+    float: left;
+    width: 40%;
+}
+.fl{
+    float: left;
+}
+.fr{
+    float: right;
+}
+.pad{
+    padding: 5px;
+}
+.brl{
+    border-left: 2px solid black;
+}
+.hero-img img{
+    float: right;
+    width: 30%;
+    margin: 20px;
+    border-radius: 1rem;
+    -webkit-border-radius: 1rem;
+    -moz-border-radius: 1rem;
+    -ms-border-radius: 1rem;
+    -o-border-radius: 1rem;
+}
+button{
+    padding: 10px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+.center{
+    text-align: center;
+}
+.benifit-cards
+{
+    margin: auto;
+}
+.clear{
+    clear: both;
+}
+.card1{
+    width: 300px;
+    height: 200px;
+    background-color: oklch(93.2% .032 255.585);
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+.card2{
+    width: 300px;
+    height: 200px;
+    margin-inline: 1%;
+    background-color: oklch(90.5% .093 164.15);
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+.card3{
+    width: 300px;
+    height: 200px;
+    background-color:oklch(90.2% .063 306.703);
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+.card1 .box{
+    margin: auto;
+    margin-top: 20px;
+    background-color: white;
+    width: 30px;
+    height: 30px;
+    border: 15px solid blue;
+    border-radius: 7px;
+    -webkit-border-radius: 7px;
+    -moz-border-radius: 7px;
+    -ms-border-radius: 7px;
+    -o-border-radius: 7px;
+}
+.card2 .box{
+    margin: auto;
+    margin-top: 20px;
+    background-color: white;
+    width: 30px;
+    height: 30px;
+    border: 15px solid oklch(59.6% .145 163.225);
+    border-radius: 7px;
+    -webkit-border-radius: 7px;
+    -moz-border-radius: 7px;
+    -ms-border-radius: 7px;
+    -o-border-radius: 7px;
+}
+.card3 .box{
+    margin: auto;
+    margin-top: 20px;
+    background-color: white;
+    width: 30px;
+    height: 30px;
+    border: 15px solid oklch(55.8% .288 302.321);
+    border-radius: 7px;
+    -webkit-border-radius: 7px;
+    -moz-border-radius: 7px;
+    -ms-border-radius: 7px;
+    -o-border-radius: 7px;
+}
+.more-benefits .img{
+    width: 40%;
+    margin-top: 20px;
+    -webkit-border-radius:;
+    -moz-border-radius:;
+    -ms-border-radius:;
+    -o-border-radius:;
+}
+.lpad{
+    padding-left: 3px;
+}
+.more-benefits .img img{
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+.reviews .card1 {
+    width: 280px;
+    height: 200px;
+    padding: 10px;
+    background-color: oklch(97% .014 254.604);
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+.reviews .card2 {
+    width: 280px;
+    height: 200px;
+    padding: 10px;
+    background-color:oklch(97.9% .021 166.113);
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+.reviews .card3 {
+    width: 280px;
+    height: 200px;
+    padding: 10px;
+    background-color:oklch(97.7% .014 308.299);
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+.reviews .card1 .author-img img{
+   text-align: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+.reviews .card2 .author-img img{
+   text-align: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+.reviews .card3 .author-img img{
+   text-align: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+table{
+    background-color: oklch(96.8% .007 247.896);
+    margin-top: 10px;
+    padding: 10px;
+    margin: auto;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+td{
+    padding: 10px;
+
+}
+.statistics{
+    margin-top: 20px;
+}
+.form-group table{
+    margin-top: 20px;
+    margin: auto;
+}
+td button{
+    background-color: black;
+    color: white;
+/* }
+.footer{
+    width: 100%;
+    background-color: oklch(21% .034 264.665);
+    color: white; */
+}
